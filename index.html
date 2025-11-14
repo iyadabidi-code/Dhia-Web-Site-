@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع ضياء الشخصي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-3d"></div>
+
+    <header>
+      <svg xmlns="http://www.w3.org/2000/svg" width="150" height="200" viewBox="0 0 150 200">
+
+  <!-- زجاجة العطر -->
+
+  <rect x="40" y="50" width="70" height="120" rx="15" ry="15" fill="#A3CEF1" stroke="#333" stroke-width="2"/>
+
+  
+
+  <!-- غطاء الزجاجة -->
+
+  <rect x="55" y="20" width="40" height="30" rx="5" ry="5" fill="#333"/>
+
+  
+
+  <!-- رذاذ النفّاحه -->
+
+  <path d="M75 20 Q70 0 80 0 Q90 0 85 20" fill="none" stroke="#A3CEF1" stroke-width="3" stroke-linecap="round"/>
+
+  
+
+  <!-- لمعة على الزجاجة -->
+
+  <ellipse cx="70" cy="80" rx="5" ry="30" fill="white" opacity="0.3"/>
+
+</svg>
+        <div class="header-content">
+            <h1 id="title" class="fade-in">مرحبًا! أنا ضياء</h1>
+            <p id="subtitle" class="fade-in">مرحبًا بك في موقعي الشخصي 🎮</p>
+        </div>
+        <nav>
+            <a href="#projects" id="nav-projects" class="nav-item">مشاريعي</a>
+            <a href="#engine" id="nav-engine" class="nav-item">محرك الألعاب</a>
+            <a href="#contact" id="nav-contact" class="nav-item">مواقع التواصل</a>
+        </nav>
+        <div class="controls">
+            <button id="theme-toggle" class="btn-animated">وضع ليلي</button>
+            <button id="lang-toggle" class="btn-animated">English</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="projects" class="fade-up">
+            <h2 id="projects-title">مشاريعي</h2>
+            <p id="projects-desc">اكتشف الألعاب التي صنعتها:</p>
+            <a href="https://dhiaabidi.itch.io/" target="_blank" class="button btn-animated" id="projects-button">زيارة مشاريعي على itch.io</a>
+        </section>
+
+        <section id="engine" class="fade-up">
+            <h2 id="engine-title">محرك الألعاب الذي أستخدمه</h2>
+            <p id="engine-desc">أطور ألعابي باستخدام:</p>
+            <a href="https://godotengine.org/fr/" target="_blank" class="button btn-animated" id="engine-button">Godot Engine</a>
+        </section>
+
+        <section id="contact" class="fade-up">
+            <h2 id="contact-title">مواقع التواصل</h2>
+            <p id="contact-desc">تابعنا على YouTube:</p>
+            <a href="https://www.youtube.com/@dhiaabidi5313" target="_blank" class="button btn-animated" id="contact-button1">قناتي على YouTube</a>
+            <a href="https://www.youtube.com/@salhsalh-dz8vb" target="_blank" class="button btn-animated" id="contact-button2">قناة صديقي على YouTube</a>
+            <p style="margin-top:20px;">تطبيق ساعدني:</p>
+            <a href="https://chatgpt.com/" target="_blank" class="button btn-animated" id="app-button">فتح التطبيق</a>
+        </section>
+    </main>
+<div class="center-btn">
+
+  <a href="https://play.unity.com/en/games/7b7d2024-dc42-4bc4-96ce-6145739fc5a2/shoter-new-uptate" target="_blank" class="my-btn">
+
+    لعبتي على Struckd
+
+  </a>
+
+</div>
+
+<style>
+
+.center-btn {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: 100vh; /* يخلي الزر يجي في وسط الصفحة عمودياً وأفقياً */
+
+}
+
+.my-btn {
+
+  display: inline-block;
+
+  padding: 12px 24px;
+
+  background: linear-gradient(135deg, #4CAF50, #2E7D32);
+
+  color: white;
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+  border-radius: 12px;
+
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+
+  transition: transform 0.2s, background 0.3s;
+
+}
+
+.my-btn:hover {
+
+  background: linear-gradient(135deg, #66BB6A, #388E3C);
+
+  transform: scale(1.05);
+
+}
+
+</style>
+    <footer>
+        <p>حقوق النشر © 2025 ضياء</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
